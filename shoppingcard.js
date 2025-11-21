@@ -1,7 +1,2 @@
-const setShoppingcard = () {
+const setShoppingcard = "ali"
 
-}
-
-×~
-
-12234!@#$%^&*()_+QWERTYUIOP{}|ASDFGHJKL:"ZXCVBNM<>?"

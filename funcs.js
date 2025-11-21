@@ -1,7 +1,5 @@
 
-const isLogin = (username) {
-    return true;
-};
+const isLogin = "card"
 
 
 
